@@ -1,0 +1,92 @@
+[
+  {
+    "destinationId": "dest_001",
+    "name": "Maldives Resort",
+    "summary": "Luxury beach paradise with crystal clear waters and overwater bungalows",
+    "itinerary": "Day 1-2: Arrival and beach relaxation. Day 3-4: Snorkeling and spa. Day 5: Water sports and sunset cruise",
+    "costLevel": "high",
+    "imageUrl": "/images/maldives.jpg",
+    "tags": {
+      "season": ["summer", "spring"],
+      "mood": ["relax"],
+      "riskTolerance": ["low"],
+      "budgetLevel": ["high"],
+      "category": "luxury_beach"
+    }
+  },
+  {
+    "destinationId": "dest_002",
+    "name": "Nepal Trekking",
+    "summary": "Adventure through the Himalayas with breathtaking mountain views",
+    "itinerary": "Day 1-2: Kathmandu exploration. Day 3-7: Annapurna Base Camp trek. Day 8: Return and celebration",
+    "costLevel": "medium",
+    "imageUrl": "/images/nepal.jpg",
+    "tags": {
+      "season": ["summer", "fall"],
+      "mood": ["adventure"],
+      "riskTolerance": ["high"],
+      "budgetLevel": ["medium"],
+      "category": "trekking"
+    }
+  },
+  {
+    "destinationId": "dest_003",
+    "name": "Kyoto Cultural Tour",
+    "summary": "Immerse yourself in Japanese culture, temples, and traditional experiences",
+    "itinerary": "Day 1-2: Temple visits. Day 3: Tea ceremony and kimono experience. Day 4-5: Historic districts and gardens",
+    "costLevel": "low",
+    "imageUrl": "/images/kyoto.jpg",
+    "tags": {
+      "season": ["spring", "fall"],
+      "mood": ["cultural"],
+      "riskTolerance": ["medium"],
+      "budgetLevel": ["low"],
+      "category": "budget_city"
+    }
+  },
+  {
+    "destinationId": "dest_004",
+    "name": "Swiss Alps Retreat",
+    "summary": "Cozy mountain getaway with skiing and alpine charm",
+    "itinerary": "Day 1-3: Skiing and snowboarding. Day 4: Mountain village exploration. Day 5: Spa and relaxation",
+    "costLevel": "high",
+    "imageUrl": "/images/swiss.jpg",
+    "tags": {
+      "season": ["winter"],
+      "mood": ["relax"],
+      "riskTolerance": ["low"],
+      "budgetLevel": ["high"],
+      "category": "cozy"
+    }
+  },
+  {
+    "destinationId": "dest_005",
+    "name": "Iceland Adventure",
+    "summary": "Extreme adventure with glaciers, volcanoes, and northern lights",
+    "itinerary": "Day 1-2: Golden Circle tour. Day 3-4: Glacier hiking. Day 5: Ice cave exploration. Day 6: Northern lights hunt",
+    "costLevel": "medium",
+    "imageUrl": "/images/iceland.jpg",
+    "tags": {
+      "season": ["winter"],
+      "mood": ["adventure"],
+      "riskTolerance": ["high"],
+      "budgetLevel": ["medium"],
+      "category": "extreme"
+    }
+  },
+  {
+    "destinationId": "dest_006",
+    "name": "Morocco Cultural Journey",
+    "summary": "Explore vibrant markets, ancient medinas, and desert landscapes",
+    "itinerary": "Day 1-2: Marrakech souks. Day 3-4: Sahara desert camp. Day 5: Fes cultural sites",
+    "costLevel": "low",
+    "imageUrl": "/images/morocco.jpg",
+    "tags": {
+      "season": ["winter"],
+      "mood": ["cultural"],
+      "riskTolerance": ["medium"],
+      "budgetLevel": ["low"],
+      "category": "local_culture"
+    }
+  }
+]
